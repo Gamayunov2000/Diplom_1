@@ -1,0 +1,25 @@
+# System files
+.DS_Store
+
+# IDE
+.idea/
+*.iml
+*.iws
+
+# Build outputs
+target/*
+!target/site/
+!target/site/jacoco/
+!target/site/jacoco/**
+build/
+out/
+
+# Logs
+*.log
+logs/
+
+# Archives
+*.zip
+*.tar.gz
+
+# Maven
